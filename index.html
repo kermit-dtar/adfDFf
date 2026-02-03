@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alien Escape Runner</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <header class="game-header">
+        <div>
+          <h1>Alien Escape Runner</h1>
+          <p>Leap over debris and reach the mothership.</p>
+        </div>
+        <div class="hud">
+          <div class="hud-item">Distance: <span id="distance">0</span>m</div>
+          <div class="hud-item">Best: <span id="best">0</span>m</div>
+        </div>
+      </header>
+      <section class="canvas-wrap">
+        <canvas id="game" width="960" height="360" aria-label="Alien runner game"></canvas>
+        <div class="overlay" id="overlay">
+          <div class="overlay-card">
+            <h2 id="overlay-title">Ready to Run?</h2>
+            <p id="overlay-message">
+              Press <strong>Space</strong> or <strong>↑</strong> to jump. Avoid the lunar debris.
+            </p>
+            <button id="start-btn" type="button">Start Mission</button>
+          </div>
+        </div>
+      </section>
+      <footer class="game-footer">
+        <p>
+          Controls: Space / ↑ to jump • R to restart • Stay airborne to clear obstacles.
+        </p>
+      </footer>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
